@@ -1,0 +1,36 @@
+.wrapper{
+    display: flex;
+    flex-direction: column;
+}
+.numbers{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+        gap: 5px;
+}
+.buttons{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+.operators{
+    display: flex;
+    flex-direction: column;
+        gap: 5px;
+}
+.button{
+    padding: 25px;
+    border-radius: 50%;
+}
+#operator{
+    background-color: orange;
+}
+#grey_button{
+    background-color: rgb(109, 109, 109);
+    color: black;
+}
+.display{   
+    padding: 25px;
+    font-size: 60px;
+    text-align: right;
+    height: 100px;
+}
